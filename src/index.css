@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #E85A24;
+  --color-brand-navy: #0D223A;
+  --color-brand-bg: #F4F6F8;
+}
+
+@keyframes pulse-custom {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+.animate-custom-pulse {
+  animation: pulse-custom 2s infinite;
+}
+
+@keyframes logo-shine {
+  0% {
+    transform: translateX(-150%) skewX(-25deg);
+  }
+  30%, 100% {
+    transform: translateX(250%) skewX(-25deg);
+  }
+}
+.animate-logo-shine {
+  animation: logo-shine 3s infinite ease-in-out;
+}
