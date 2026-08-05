@@ -25,16 +25,20 @@ const servicesData: ServiceData[] = [
     ],
     images: [
       {
-        url: "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80",
-        alt: "Professional interior painting"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963282/IMG_4119_wy4z1f.jpg",
+        alt: "Interior Painting & Wall Trim Finish"
       },
       {
-        url: "https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80",
-        alt: "Freshly painted modern living room"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963278/IMG_4115_lfeqlg.jpg",
+        alt: "Interior Remodeling & Flooring Detail"
       },
       {
-        url: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
-        alt: "Clean wall finishes and trim"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963275/IMG_4108_tjatgm.jpg",
+        alt: "High Quality Interior Wall & Drywall Finish"
+      },
+      {
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963275/IMG_4109_bakwih.jpg",
+        alt: "Custom Painting & Interior Trim Execution"
       }
     ]
   },
@@ -50,16 +54,16 @@ const servicesData: ServiceData[] = [
     ],
     images: [
       {
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963278/IMG_4115_lfeqlg.jpg",
+        alt: "Flooring Installation (Tile, LVP, Hardwood)"
+      },
+      {
         url: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80",
         alt: "Hardwood flooring installation"
       },
       {
         url: "https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=800&q=80",
         alt: "Modern tile floor in renovated home"
-      },
-      {
-        url: "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
-        alt: "Luxury vinyl plank flooring"
       }
     ]
   },
@@ -75,16 +79,16 @@ const servicesData: ServiceData[] = [
     ],
     images: [
       {
-        url: "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80",
-        alt: "Custom kitchen cabinets"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963275/IMG_4106_lgqur0.jpg",
+        alt: "Custom Kitchen Cabinet Installation"
       },
       {
-        url: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80",
-        alt: "Modern white shaker kitchen cabinets"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963276/IMG_4110_a6weyo.jpg",
+        alt: "Modern Custom Cabinets & Storage"
       },
       {
-        url: "https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80",
-        alt: "Luxury bathroom vanity cabinetry"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963276/IMG_4111_pdclsp.jpg",
+        alt: "Custom Cabinetry Craftsmanship & Finish"
       }
     ]
   },
@@ -100,16 +104,24 @@ const servicesData: ServiceData[] = [
     ],
     images: [
       {
-        url: "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80",
-        alt: "Quartz kitchen island countertop"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963285/IMG_4113_qef7t5.jpg",
+        alt: "Quartz & Granite Countertop Installation"
       },
       {
-        url: "https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80",
-        alt: "Granite kitchen counter finish"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963278/IMG_4117_mbfbl8.jpg",
+        alt: "Custom Quartz Countertop Finish"
       },
       {
-        url: "https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80",
-        alt: "Luxury stone countertop detail"
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963278/IMG_4121_fiq0hk.jpg",
+        alt: "Luxury Kitchen Island Granite Surface"
+      },
+      {
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963278/IMG_4114_pjerca.jpg",
+        alt: "Precision Cut Countertop Edges"
+      },
+      {
+        url: "https://res.cloudinary.com/mcmdjnsb/image/upload/v1785963278/IMG_4115_lfeqlg.jpg",
+        alt: "Modern Quartz & Granite Countertop Detail"
       }
     ]
   }

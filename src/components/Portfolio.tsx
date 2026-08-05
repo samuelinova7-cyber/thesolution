@@ -14,59 +14,59 @@ interface ProjectItem {
 }
 
 const projects: ProjectItem[] = [
-  // 5 Interiors & Painting
+  // User's Real Recent Work Photos
   {
     id: 1,
     categoryKey: 'interiors',
     categoryName: 'Interiors & Painting',
-    title: 'Modern Living Room Refresh',
+    title: 'Modern Living Room & Trim Refresh',
     location: 'Orlando, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80',
-    tag: 'Interior Painting & Trim'
+    imageUrl: 'https://res.cloudinary.com/mcmdjnsb/image/upload/v1785965705/me_de_varia_oes__1_nrpz9m.jpg',
+    tag: 'Interior Remodeling'
   },
   {
     id: 2,
-    categoryKey: 'interiors',
-    categoryName: 'Interiors & Painting',
-    title: 'Master Suite Accent Wall & Drywall',
+    categoryKey: 'cabinets',
+    categoryName: 'Cabinets & Countertops',
+    title: 'Custom Kitchen Cabinetry Transformation',
     location: 'Winter Park, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=800&q=80',
-    tag: 'Drywall & Custom Paint'
+    imageUrl: 'https://res.cloudinary.com/mcmdjnsb/image/upload/v1785965703/me_de_outras_varia_oes__3_rvwdas.jpg',
+    tag: 'Custom Cabinets'
   },
   {
     id: 3,
-    categoryKey: 'interiors',
-    categoryName: 'Interiors & Painting',
-    title: 'High-Ceiling Foyer Finish',
+    categoryKey: 'flooring',
+    categoryName: 'Flooring & Tile',
+    title: 'Luxury Flooring & Open Plan Tile',
     location: 'Kissimmee, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80',
-    tag: 'Premium Interior Finish'
+    imageUrl: 'https://res.cloudinary.com/mcmdjnsb/image/upload/v1785965704/me_de_varia_oes__2_xgnyht.jpg',
+    tag: 'Premium Flooring'
   },
   {
     id: 4,
     categoryKey: 'interiors',
     categoryName: 'Interiors & Painting',
-    title: 'Open Concept Great Room Paint',
+    title: 'Full House Interior & Drywall Finish',
     location: 'Lake Nona, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80',
-    tag: 'Full House Repaint'
+    imageUrl: 'https://res.cloudinary.com/mcmdjnsb/image/upload/v1785965703/mais_outras_varia_oes_1_wf5mjv.jpg',
+    tag: 'Full House Finish'
   },
   {
     id: 5,
-    categoryKey: 'interiors',
-    categoryName: 'Interiors & Painting',
-    title: 'Custom Crown Molding & Trim Repair',
+    categoryKey: 'cabinets',
+    categoryName: 'Cabinets & Countertops',
+    title: 'Quartz Island & Custom Kitchen Countertops',
     location: 'Windermere, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80',
-    tag: 'Trim & Wood Finishes'
+    imageUrl: 'https://res.cloudinary.com/mcmdjnsb/image/upload/v1785965703/mais_outras_varia_oes_2_ifzkcv.jpg',
+    tag: 'Quartz & Stone Work'
   },
 
-  // 5 Flooring & Tile
+  // Additional Completed Projects
   {
     id: 6,
     categoryKey: 'flooring',
     categoryName: 'Flooring & Tile',
-    title: 'Luxury Vinyl Plank (LVP) Overhaul',
+    title: 'Waterproof LVP Overhaul',
     location: 'Davenport, FL',
     imageUrl: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?auto=format&fit=crop&w=800&q=80',
     tag: 'Waterproof LVP'
@@ -82,77 +82,21 @@ const projects: ProjectItem[] = [
   },
   {
     id: 8,
-    categoryKey: 'flooring',
-    categoryName: 'Flooring & Tile',
-    title: 'Engineered Hardwood Hallway',
-    location: 'Orlando, FL',
+    categoryKey: 'interiors',
+    categoryName: 'Interiors & Painting',
+    title: 'High-Ceiling Foyer Finish',
+    location: 'Kissimmee, FL',
     imageUrl: 'https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80',
-    tag: 'Hardwood Flooring'
-  },
-  {
-    id: 9,
-    categoryKey: 'flooring',
-    categoryName: 'Flooring & Tile',
-    title: 'Herringbone Pattern Entryway Tile',
-    location: 'Celebration, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80',
-    tag: 'Custom Pattern Tile'
+    tag: 'Premium Interior Finish'
   },
   {
     id: 10,
-    categoryKey: 'flooring',
-    categoryName: 'Flooring & Tile',
-    title: 'Main Floor Open Plan LVP Installation',
-    location: 'St. Cloud, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80',
-    tag: 'LVP & Baseboards'
-  },
-
-  // 5 Cabinets & Countertops
-  {
-    id: 11,
-    categoryKey: 'cabinets',
-    categoryName: 'Cabinets & Countertops',
-    title: 'White Shaker Kitchen Cabinets',
-    location: 'Orlando, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80',
-    tag: 'Custom Cabinets'
-  },
-  {
-    id: 12,
-    categoryKey: 'cabinets',
-    categoryName: 'Cabinets & Countertops',
-    title: 'Calacatta Quartz Island Countertop',
-    location: 'Kissimmee, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=800&q=80',
-    tag: 'Quartz Countertops'
-  },
-  {
-    id: 13,
     categoryKey: 'cabinets',
     categoryName: 'Cabinets & Countertops',
     title: 'Dual Vanity Bathroom Cabinets',
     location: 'Winter Park, FL',
     imageUrl: 'https://images.unsplash.com/photo-1507089947368-19c1da9775ae?auto=format&fit=crop&w=800&q=80',
     tag: 'Vanity & Stone Top'
-  },
-  {
-    id: 14,
-    categoryKey: 'cabinets',
-    categoryName: 'Cabinets & Countertops',
-    title: 'Polished Granite Kitchen Tops',
-    location: 'Lake Nona, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1556909212-d5b604d0c90d?auto=format&fit=crop&w=800&q=80',
-    tag: 'Granite Slab'
-  },
-  {
-    id: 15,
-    categoryKey: 'cabinets',
-    categoryName: 'Cabinets & Countertops',
-    title: 'Modern Charcoal Kitchen Island',
-    location: 'Windermere, FL',
-    imageUrl: 'https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=800&q=80',
-    tag: 'Island & Soft Close'
   }
 ];
 
